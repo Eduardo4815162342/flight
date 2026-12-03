@@ -579,14 +579,14 @@
     "arrival": "NCE",
     "outbound": "2027-01-03",
     "inbound": "2027-01-18",
-    "price": 9163.0,
+    "price": 9226.0,
     "stops": 1,
     "duration_minutes": 885,
     "airline": "ITA",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+NCE+on+2027-01-03",
-    "last_notified_signature": "GRU|NCE|2027-01-03|2027-01-18|ITA|9163.0|1|885"
+    "last_notified_signature": "GRU|NCE|2027-01-03|2027-01-18|ITA|9226.0|1|885"
   },
   "VCP-OPO-2027-01-03-2027-01-18": {
     "origin": "VCP",
@@ -649,14 +649,14 @@
     "arrival": "MAD",
     "outbound": "2027-01-03",
     "inbound": "2027-01-16",
-    "price": 8957.0,
+    "price": 7570.0,
     "stops": 1,
-    "duration_minutes": 880,
-    "airline": "LATAM, Air Europa",
+    "duration_minutes": 990,
+    "airline": "ITA",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+MAD+on+2027-01-03",
-    "last_notified_signature": "GRU|MAD|2027-01-03|2027-01-16|LATAM, Air Europa|8957.0|1|880"
+    "last_notified_signature": "GRU|MAD|2027-01-03|2027-01-16|ITA|7570.0|1|990"
   },
   "GRU-MRS-2027-01-03-2027-01-18": {
     "origin": "GRU",
@@ -1223,14 +1223,14 @@
     "arrival": "MRS",
     "outbound": "2027-01-04",
     "inbound": "2027-01-19",
-    "price": 10765.0,
+    "price": 10638.0,
     "stops": 1,
-    "duration_minutes": 1010,
-    "airline": "Iberia",
+    "duration_minutes": 845,
+    "airline": "Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+MRS+on+2027-01-04",
-    "last_notified_signature": "GRU|MRS|2027-01-04|2027-01-19|Iberia|10765.0|1|1010"
+    "last_notified_signature": "GRU|MRS|2027-01-04|2027-01-19|Tap Air Portugal|10638.0|1|845"
   },
   "GRU-MRS-2027-01-03-2027-01-16": {
     "origin": "GRU",
@@ -1279,14 +1279,14 @@
     "arrival": "BCN",
     "outbound": "2027-01-03",
     "inbound": "2027-01-19",
-    "price": 8128.0,
+    "price": 7793.0,
     "stops": 1,
-    "duration_minutes": 1220,
-    "airline": "Avianca",
+    "duration_minutes": 1135,
+    "airline": "Lufthansa",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+BCN+on+2027-01-03",
-    "last_notified_signature": "GRU|BCN|2027-01-03|2027-01-19|Avianca|8128.0|1|1220"
+    "last_notified_signature": "GRU|BCN|2027-01-03|2027-01-19|Lufthansa|7793.0|1|1135"
   },
   "GRU-BCN-2027-01-06-2027-01-18": {
     "origin": "GRU",
@@ -1475,14 +1475,14 @@
     "arrival": "OPO",
     "outbound": "2027-01-04",
     "inbound": "2027-01-18",
-    "price": 9420.0,
+    "price": 8660.0,
     "stops": 1,
-    "duration_minutes": 810,
+    "duration_minutes": 1310,
     "airline": "Iberia",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+OPO+on+2027-01-04",
-    "last_notified_signature": "GRU|OPO|2027-01-04|2027-01-18|Iberia|9420.0|1|810"
+    "last_notified_signature": "GRU|OPO|2027-01-04|2027-01-18|Iberia|8660.0|1|1310"
   },
   "GRU-OPO-2027-01-07-2027-01-16": {
     "origin": "GRU",
@@ -1643,14 +1643,14 @@
     "arrival": "LIS",
     "outbound": "2027-01-07",
     "inbound": "2027-01-19",
-    "price": 8460.0,
+    "price": 8264.0,
     "stops": 1,
     "duration_minutes": 1131,
     "airline": "KLM, Transavia",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+LIS+on+2027-01-07",
-    "last_notified_signature": "GRU|LIS|2027-01-07|2027-01-19|KLM, Transavia|8460.0|1|1131"
+    "last_notified_signature": "GRU|LIS|2027-01-07|2027-01-19|KLM, Transavia|8264.0|1|1131"
   },
   "GRU-MRS-2027-01-07-2027-01-17": {
     "origin": "GRU",
@@ -1671,14 +1671,14 @@
     "arrival": "OPO",
     "outbound": "2027-01-03",
     "inbound": "2027-01-18",
-    "price": 10119.0,
+    "price": 9488.0,
     "stops": 1,
     "duration_minutes": 810,
     "airline": "Iberia",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+OPO+on+2027-01-03",
-    "last_notified_signature": "GRU|OPO|2027-01-03|2027-01-18|Iberia|10119.0|1|810"
+    "last_notified_signature": "GRU|OPO|2027-01-03|2027-01-18|Iberia|9488.0|1|810"
   },
   "VCP-MRS-2027-01-07-2027-01-16": {
     "origin": "VCP",
@@ -2063,35 +2063,35 @@
     "observed_at": "2026-12-03"
   },
   "_current-Madrid-value": {
-    "price": 8112.0,
+    "price": 7570.0,
     "observed_at": "2026-12-03"
   },
   "_current-Barcelona-cheapest": {
-    "price": 8128.0,
+    "price": 7793.0,
     "observed_at": "2026-12-03"
   },
   "_current-Barcelona-value": {
-    "price": 9788.0,
+    "price": 9111.0,
     "observed_at": "2026-12-03"
   },
   "_current-Nice-cheapest": {
-    "price": 9190.0,
+    "price": 9226.0,
     "observed_at": "2026-12-03"
   },
   "_current-Nice-value": {
-    "price": 10450.0,
+    "price": 9226.0,
     "observed_at": "2026-12-03"
   },
   "_current-Paris-cheapest": {
-    "price": 9030.0,
+    "price": 9002.0,
     "observed_at": "2026-12-03"
   },
   "_current-Paris-value": {
-    "price": 9499.0,
+    "price": 10020.0,
     "observed_at": "2026-12-03"
   },
   "_current-Lisboa-cheapest": {
-    "price": 8294.0,
+    "price": 8264.0,
     "observed_at": "2026-12-03"
   },
   "_current-Lisboa-value": {
@@ -2103,11 +2103,11 @@
     "observed_at": "2026-12-03"
   },
   "_current-Porto-value": {
-    "price": 8745.0,
+    "price": 9488.0,
     "observed_at": "2026-12-03"
   },
   "_current-Lyon-cheapest": {
-    "price": 9747.0,
+    "price": 9886.0,
     "observed_at": "2026-12-03"
   },
   "_current-Lyon-value": {
@@ -2115,11 +2115,11 @@
     "observed_at": "2026-12-03"
   },
   "_current-Marselha-cheapest": {
-    "price": 9164.0,
+    "price": 9510.0,
     "observed_at": "2026-12-03"
   },
   "_current-Marselha-value": {
-    "price": 11161.0,
+    "price": 10638.0,
     "observed_at": "2026-12-03"
   },
   "GRU-ORY-2027-01-06-2027-01-18": {
@@ -2351,14 +2351,14 @@
     "arrival": "LYS",
     "outbound": "2027-01-06",
     "inbound": "2027-01-17",
-    "price": 9709.0,
+    "price": 9886.0,
     "stops": 2,
     "duration_minutes": 1115,
     "airline": "Air France, KLM",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+LYS+on+2027-01-06",
-    "last_notified_signature": "GRU|LYS|2027-01-06|2027-01-17|Air France, KLM|9709.0|2|1115"
+    "last_notified_signature": "GRU|LYS|2027-01-06|2027-01-17|Air France, KLM|9886.0|2|1115"
   },
   "GRU-LYS-2027-01-03-2027-01-17": {
     "origin": "GRU",
@@ -2645,14 +2645,14 @@
     "arrival": "BCN",
     "outbound": "2027-01-02",
     "inbound": "2027-01-17",
-    "price": 8518.0,
+    "price": 9111.0,
     "stops": 1,
-    "duration_minutes": 775,
-    "airline": "LATAM, Iberia",
+    "duration_minutes": 915,
+    "airline": "LATAM, Air Europa",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+BCN+on+2027-01-02",
-    "last_notified_signature": "GRU|BCN|2027-01-02|2027-01-17|LATAM, Iberia|8518.0|1|775"
+    "last_notified_signature": "GRU|BCN|2027-01-02|2027-01-17|LATAM, Air Europa|9111.0|1|915"
   },
   "GRU-MAD-2027-01-02-2027-01-16": {
     "origin": "GRU",
@@ -2855,14 +2855,14 @@
     "arrival": "CDG",
     "outbound": "2027-01-06",
     "inbound": "2027-01-18",
-    "price": 9993.0,
+    "price": 10020.0,
     "stops": 1,
-    "duration_minutes": 905,
-    "airline": "ITA",
+    "duration_minutes": 871,
+    "airline": "KLM, Air France",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+CDG+on+2027-01-06",
-    "last_notified_signature": "GRU|CDG|2027-01-06|2027-01-18|ITA|9993.0|1|905"
+    "last_notified_signature": "GRU|CDG|2027-01-06|2027-01-18|KLM, Air France|10020.0|1|871"
   },
   "VCP-OPO-2027-01-03-2027-01-19": {
     "origin": "VCP",
@@ -2925,14 +2925,14 @@
     "arrival": "CDG",
     "outbound": "2027-01-04",
     "inbound": "2027-01-18",
-    "price": 9499.0,
+    "price": 9002.0,
     "stops": 1,
-    "duration_minutes": 905,
-    "airline": "ITA",
+    "duration_minutes": 1145,
+    "airline": "Avianca",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+CDG+on+2027-01-04",
-    "last_notified_signature": "GRU|CDG|2027-01-04|2027-01-18|ITA|9499.0|1|905"
+    "last_notified_signature": "GRU|CDG|2027-01-04|2027-01-18|Avianca|9002.0|1|1145"
   },
   "VCP-OPO-2027-01-03-2027-01-17": {
     "origin": "VCP",
@@ -2967,14 +2967,14 @@
     "arrival": "MRS",
     "outbound": "2027-01-07",
     "inbound": "2027-01-18",
-    "price": 9768.0,
-    "stops": 1,
-    "duration_minutes": 1316,
-    "airline": "KLM",
+    "price": 9510.0,
+    "stops": 2,
+    "duration_minutes": 1185,
+    "airline": "LATAM, Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+MRS+on+2027-01-07",
-    "last_notified_signature": "GRU|MRS|2027-01-07|2027-01-18|KLM|9768.0|1|1316"
+    "last_notified_signature": "GRU|MRS|2027-01-07|2027-01-18|LATAM, Tap Air Portugal|9510.0|2|1185"
   },
   "GRU-NCE-2027-01-05-2027-01-18": {
     "origin": "GRU",
