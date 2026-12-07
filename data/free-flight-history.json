@@ -887,14 +887,14 @@
     "arrival": "NCE",
     "outbound": "2027-01-05",
     "inbound": "2027-01-16",
-    "price": 9500.0,
-    "stops": 1,
-    "duration_minutes": 885,
-    "airline": "ITA",
+    "price": 10280.0,
+    "stops": 2,
+    "duration_minutes": 1020,
+    "airline": "ITA, Lufthansa",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+NCE+on+2027-01-05",
-    "last_notified_signature": "GRU|NCE|2027-01-05|2027-01-16|ITA|9500.0|1|885"
+    "last_notified_signature": "GRU|NCE|2027-01-05|2027-01-16|ITA, Lufthansa|10280.0|2|1020"
   },
   "GRU-LYS-2027-01-06-2027-01-19": {
     "origin": "GRU",
@@ -1223,14 +1223,14 @@
     "arrival": "MRS",
     "outbound": "2027-01-04",
     "inbound": "2027-01-19",
-    "price": 9742.0,
+    "price": 10596.0,
     "stops": 2,
     "duration_minutes": 1005,
     "airline": "ITA, Lufthansa",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+MRS+on+2027-01-04",
-    "last_notified_signature": "GRU|MRS|2027-01-04|2027-01-19|ITA, Lufthansa|9742.0|2|1005"
+    "last_notified_signature": "GRU|MRS|2027-01-04|2027-01-19|ITA, Lufthansa|10596.0|2|1005"
   },
   "GRU-MRS-2027-01-03-2027-01-16": {
     "origin": "GRU",
@@ -2035,14 +2035,14 @@
     "arrival": "ORY",
     "outbound": "2027-01-06",
     "inbound": "2027-01-17",
-    "price": 9104.0,
+    "price": 11180.0,
     "stops": 1,
-    "duration_minutes": 1090,
+    "duration_minutes": 950,
     "airline": "Azul, Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+ORY+on+2027-01-06",
-    "last_notified_signature": "VCP|ORY|2027-01-06|2027-01-17|Azul, Tap Air Portugal|9104.0|1|1090"
+    "last_notified_signature": "VCP|ORY|2027-01-06|2027-01-17|Azul, Tap Air Portugal|11180.0|1|950"
   },
   "VCP-MRS-2027-01-04-2027-01-19": {
     "origin": "VCP",
@@ -2075,19 +2075,19 @@
     "observed_at": "2026-12-07"
   },
   "_current-Nice-cheapest": {
-    "price": 8386.0,
+    "price": 10280.0,
     "observed_at": "2026-12-07"
   },
   "_current-Nice-value": {
-    "price": 9497.0,
+    "price": 10280.0,
     "observed_at": "2026-12-07"
   },
   "_current-Paris-cheapest": {
-    "price": 8609.0,
+    "price": 11180.0,
     "observed_at": "2026-12-07"
   },
   "_current-Paris-value": {
-    "price": 10154.0,
+    "price": 11180.0,
     "observed_at": "2026-12-07"
   },
   "_current-Lisboa-cheapest": {
@@ -2115,11 +2115,11 @@
     "observed_at": "2026-12-07"
   },
   "_current-Marselha-cheapest": {
-    "price": 9620.0,
+    "price": 10596.0,
     "observed_at": "2026-12-07"
   },
   "_current-Marselha-value": {
-    "price": 11016.0,
+    "price": 10596.0,
     "observed_at": "2026-12-07"
   },
   "GRU-ORY-2027-01-06-2027-01-18": {
