@@ -1013,14 +1013,14 @@
     "arrival": "NCE",
     "outbound": "2027-01-07",
     "inbound": "2027-01-19",
-    "price": 9539.0,
+    "price": 11100.0,
     "stops": 1,
-    "duration_minutes": 885,
-    "airline": "ITA",
+    "duration_minutes": 926,
+    "airline": "KLM",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+NCE+on+2027-01-07",
-    "last_notified_signature": "GRU|NCE|2027-01-07|2027-01-19|ITA|9539.0|1|885"
+    "last_notified_signature": "GRU|NCE|2027-01-07|2027-01-19|KLM|11100.0|1|926"
   },
   "GRU-OPO-2027-01-04-2027-01-17": {
     "origin": "GRU",
@@ -1167,14 +1167,14 @@
     "arrival": "LIS",
     "outbound": "2027-01-06",
     "inbound": "2027-01-18",
-    "price": 9835.0,
-    "stops": 0,
-    "duration_minutes": 580,
+    "price": 9712.0,
+    "stops": 1,
+    "duration_minutes": 850,
     "airline": "LATAM",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+LIS+on+2027-01-06",
-    "last_notified_signature": "GRU|LIS|2027-01-06|2027-01-18|LATAM|9835.0|0|580"
+    "last_notified_signature": "GRU|LIS|2027-01-06|2027-01-18|LATAM|9712.0|1|850"
   },
   "GRU-CDG-2027-01-04-2027-01-17": {
     "origin": "GRU",
@@ -2075,27 +2075,27 @@
     "observed_at": "2026-12-16"
   },
   "_current-Nice-cheapest": {
-    "price": 8736.0,
-    "observed_at": "2026-12-16"
+    "price": 11100.0,
+    "observed_at": "2026-12-17"
   },
   "_current-Nice-value": {
-    "price": 10210.0,
-    "observed_at": "2026-12-16"
+    "price": 11100.0,
+    "observed_at": "2026-12-17"
   },
   "_current-Paris-cheapest": {
-    "price": 8650.0,
+    "price": 9102.0,
     "observed_at": "2026-12-17"
   },
   "_current-Paris-value": {
-    "price": 8650.0,
+    "price": 9679.0,
     "observed_at": "2026-12-17"
   },
   "_current-Lisboa-cheapest": {
-    "price": 11896.0,
+    "price": 9712.0,
     "observed_at": "2026-12-17"
   },
   "_current-Lisboa-value": {
-    "price": 11896.0,
+    "price": 9712.0,
     "observed_at": "2026-12-17"
   },
   "_current-Porto-cheapest": {
@@ -2107,12 +2107,12 @@
     "observed_at": "2026-12-16"
   },
   "_current-Lyon-cheapest": {
-    "price": 9779.0,
-    "observed_at": "2026-12-16"
+    "price": 18196.0,
+    "observed_at": "2026-12-17"
   },
   "_current-Lyon-value": {
-    "price": 10667.0,
-    "observed_at": "2026-12-16"
+    "price": 18196.0,
+    "observed_at": "2026-12-17"
   },
   "_current-Marselha-cheapest": {
     "price": 11361.0,
@@ -2211,14 +2211,14 @@
     "arrival": "CDG",
     "outbound": "2027-01-05",
     "inbound": "2027-01-18",
-    "price": 8611.0,
-    "stops": 2,
-    "duration_minutes": 1200,
+    "price": 9679.0,
+    "stops": 1,
+    "duration_minutes": 1005,
     "airline": "ITA",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+CDG+on+2027-01-05",
-    "last_notified_signature": "GRU|CDG|2027-01-05|2027-01-18|ITA|8611.0|2|1200"
+    "last_notified_signature": "GRU|CDG|2027-01-05|2027-01-18|ITA|9679.0|1|1005"
   },
   "VCP-MAD-2027-01-04-2027-01-19": {
     "origin": "VCP",
@@ -2911,14 +2911,14 @@
     "arrival": "CDG",
     "outbound": "2027-01-04",
     "inbound": "2027-01-19",
-    "price": 7888.0,
+    "price": 9102.0,
     "stops": 1,
-    "duration_minutes": 1300,
-    "airline": "ITA",
+    "duration_minutes": 1140,
+    "airline": "LATAM, Vueling",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+CDG+on+2027-01-04",
-    "last_notified_signature": "GRU|CDG|2027-01-04|2027-01-19|ITA|7888.0|1|1300"
+    "last_notified_signature": "GRU|CDG|2027-01-04|2027-01-19|LATAM, Vueling|9102.0|1|1140"
   },
   "GRU-CDG-2027-01-04-2027-01-18": {
     "origin": "GRU",
@@ -4045,14 +4045,14 @@
     "arrival": "LYS",
     "outbound": "2027-01-04",
     "inbound": "2027-01-18",
-    "price": 12774.0,
+    "price": 18196.0,
     "stops": 2,
-    "duration_minutes": 1110,
-    "airline": "Azul, Tap Air Portugal",
+    "duration_minutes": 1145,
+    "airline": "Gol, Lufthansa, Discover Airlines",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+LYS+on+2027-01-04",
-    "last_notified_signature": "VCP|LYS|2027-01-04|2027-01-18|Azul, Tap Air Portugal|12774.0|2|1110"
+    "last_notified_signature": "VCP|LYS|2027-01-04|2027-01-18|Gol, Lufthansa, Discover Airlines|18196.0|2|1145"
   },
   "GRU-LIS-2027-01-03-2027-01-18": {
     "origin": "GRU",
