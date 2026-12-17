@@ -2083,12 +2083,12 @@
     "observed_at": "2026-12-16"
   },
   "_current-Paris-cheapest": {
-    "price": 8490.0,
-    "observed_at": "2026-12-16"
+    "price": 11479.0,
+    "observed_at": "2026-12-17"
   },
   "_current-Paris-value": {
-    "price": 9723.0,
-    "observed_at": "2026-12-16"
+    "price": 11479.0,
+    "observed_at": "2026-12-17"
   },
   "_current-Lisboa-cheapest": {
     "price": 7957.0,
@@ -4333,5 +4333,19 @@
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+ORY+on+2027-01-04",
     "last_notified_signature": "VCP|ORY|2027-01-04|2027-01-16|Azul, Tap Air Portugal|13427.0|2|1070"
+  },
+  "VCP-CDG-2027-01-04-2027-01-17": {
+    "origin": "VCP",
+    "arrival": "CDG",
+    "outbound": "2027-01-04",
+    "inbound": "2027-01-17",
+    "price": 11479.0,
+    "stops": 1,
+    "duration_minutes": 1020,
+    "airline": "Gol, Air France",
+    "departure": "",
+    "arrival_time": "",
+    "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+CDG+on+2027-01-04",
+    "last_notified_signature": "VCP|CDG|2027-01-04|2027-01-17|Gol, Air France|11479.0|1|1020"
   }
 }
