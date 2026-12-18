@@ -2059,11 +2059,11 @@
     "last_notified_signature": "VCP|MRS|2027-01-04|2027-01-19|Azul, Tap Air Portugal|11216.0|1|955"
   },
   "_current-Madrid-cheapest": {
-    "price": 7824.0,
+    "price": 14453.0,
     "observed_at": "2026-12-18"
   },
   "_current-Madrid-value": {
-    "price": 10184.0,
+    "price": 14453.0,
     "observed_at": "2026-12-18"
   },
   "_current-Barcelona-cheapest": {
@@ -2091,11 +2091,11 @@
     "observed_at": "2026-12-18"
   },
   "_current-Lisboa-cheapest": {
-    "price": 8255.0,
+    "price": 12166.0,
     "observed_at": "2026-12-18"
   },
   "_current-Lisboa-value": {
-    "price": 9903.0,
+    "price": 12166.0,
     "observed_at": "2026-12-18"
   },
   "_current-Porto-cheapest": {
@@ -4129,14 +4129,14 @@
     "arrival": "MAD",
     "outbound": "2027-01-02",
     "inbound": "2027-01-18",
-    "price": 10132.0,
+    "price": 14453.0,
     "stops": 2,
-    "duration_minutes": 1200,
-    "airline": "Azul, Tap Air Portugal",
+    "duration_minutes": 1180,
+    "airline": "LATAM, Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+MAD+on+2027-01-02",
-    "last_notified_signature": "VCP|MAD|2027-01-02|2027-01-18|Azul, Tap Air Portugal|10132.0|2|1200"
+    "last_notified_signature": "VCP|MAD|2027-01-02|2027-01-18|LATAM, Tap Air Portugal|14453.0|2|1180"
   },
   "GRU-NCE-2027-01-03-2027-01-17": {
     "origin": "GRU",
@@ -4347,5 +4347,19 @@
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+CDG+on+2027-01-04",
     "last_notified_signature": "VCP|CDG|2027-01-04|2027-01-17|Gol, Air France|11479.0|1|1020"
+  },
+  "VCP-LIS-2027-01-02-2027-01-19": {
+    "origin": "VCP",
+    "arrival": "LIS",
+    "outbound": "2027-01-02",
+    "inbound": "2027-01-19",
+    "price": 12166.0,
+    "stops": 2,
+    "duration_minutes": 1270,
+    "airline": "Gol, Air France",
+    "departure": "",
+    "arrival_time": "",
+    "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+LIS+on+2027-01-02",
+    "last_notified_signature": "VCP|LIS|2027-01-02|2027-01-19|Gol, Air France|12166.0|2|1270"
   }
 }
