@@ -2059,19 +2059,19 @@
     "last_notified_signature": "VCP|MRS|2027-01-04|2027-01-19|Azul, Tap Air Portugal|11216.0|1|955"
   },
   "_current-Madrid-cheapest": {
-    "price": 8158.0,
-    "observed_at": "2026-12-22"
+    "price": 10114.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Madrid-value": {
-    "price": 8158.0,
-    "observed_at": "2026-12-22"
+    "price": 10114.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Barcelona-cheapest": {
-    "price": 7343.0,
+    "price": 9943.0,
     "observed_at": "2026-12-23"
   },
   "_current-Barcelona-value": {
-    "price": 7343.0,
+    "price": 9943.0,
     "observed_at": "2026-12-23"
   },
   "_current-Nice-cheapest": {
@@ -2083,11 +2083,11 @@
     "observed_at": "2026-12-23"
   },
   "_current-Paris-cheapest": {
-    "price": 8201.0,
+    "price": 10045.0,
     "observed_at": "2026-12-23"
   },
   "_current-Paris-value": {
-    "price": 8201.0,
+    "price": 10045.0,
     "observed_at": "2026-12-23"
   },
   "_current-Lisboa-cheapest": {
@@ -2099,12 +2099,12 @@
     "observed_at": "2026-12-23"
   },
   "_current-Porto-cheapest": {
-    "price": 7241.0,
-    "observed_at": "2026-12-22"
+    "price": 7554.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Porto-value": {
-    "price": 12742.0,
-    "observed_at": "2026-12-22"
+    "price": 7554.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Lyon-cheapest": {
     "price": 10195.0,
@@ -2757,14 +2757,14 @@
     "arrival": "MAD",
     "outbound": "2027-01-07",
     "inbound": "2027-01-19",
-    "price": 7030.0,
-    "stops": 0,
-    "duration_minutes": 610,
-    "airline": "Azul",
+    "price": 10114.0,
+    "stops": 2,
+    "duration_minutes": 1320,
+    "airline": "Azul, Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+MAD+on+2027-01-07",
-    "last_notified_signature": "VCP|MAD|2027-01-07|2027-01-19|Azul|7030.0|0|610"
+    "last_notified_signature": "VCP|MAD|2027-01-07|2027-01-19|Azul, Tap Air Portugal|10114.0|2|1320"
   },
   "GRU-ORY-2027-01-07-2027-01-18": {
     "origin": "GRU",
@@ -3177,14 +3177,14 @@
     "arrival": "OPO",
     "outbound": "2027-01-05",
     "inbound": "2027-01-16",
-    "price": 9942.0,
+    "price": 7554.0,
     "stops": 0,
     "duration_minutes": 605,
     "airline": "Azul",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+OPO+on+2027-01-05",
-    "last_notified_signature": "VCP|OPO|2027-01-05|2027-01-16|Azul|9942.0|0|605"
+    "last_notified_signature": "VCP|OPO|2027-01-05|2027-01-16|Azul|7554.0|0|605"
   },
   "VCP-MAD-2027-01-06-2027-01-18": {
     "origin": "VCP",
@@ -3723,14 +3723,14 @@
     "arrival": "BCN",
     "outbound": "2027-01-07",
     "inbound": "2027-01-17",
-    "price": 9096.0,
-    "stops": 1,
-    "duration_minutes": 785,
+    "price": 9943.0,
+    "stops": 2,
+    "duration_minutes": 1320,
     "airline": "Azul, Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+BCN+on+2027-01-07",
-    "last_notified_signature": "VCP|BCN|2027-01-07|2027-01-17|Azul, Tap Air Portugal|9096.0|1|785"
+    "last_notified_signature": "VCP|BCN|2027-01-07|2027-01-17|Azul, Tap Air Portugal|9943.0|2|1320"
   },
   "GRU-MAD-2027-01-05-2027-01-16": {
     "origin": "GRU",
@@ -4529,5 +4529,19 @@
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+MRS+on+2027-01-05",
     "last_notified_signature": "VCP|MRS|2027-01-05|2027-01-16|Gol, Tap Air Portugal|15113.0|2|1155"
+  },
+  "VCP-CDG-2027-01-04-2027-01-19": {
+    "origin": "VCP",
+    "arrival": "CDG",
+    "outbound": "2027-01-04",
+    "inbound": "2027-01-19",
+    "price": 10045.0,
+    "stops": 1,
+    "duration_minutes": 1020,
+    "airline": "Gol, Air France",
+    "departure": "",
+    "arrival_time": "",
+    "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+CDG+on+2027-01-04",
+    "last_notified_signature": "VCP|CDG|2027-01-04|2027-01-19|Gol, Air France|10045.0|1|1020"
   }
 }
