@@ -2075,28 +2075,28 @@
     "observed_at": "2026-12-22"
   },
   "_current-Nice-cheapest": {
-    "price": 9741.0,
-    "observed_at": "2026-12-22"
+    "price": 8134.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Nice-value": {
-    "price": 9741.0,
-    "observed_at": "2026-12-22"
+    "price": 8134.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Paris-cheapest": {
-    "price": 8955.0,
-    "observed_at": "2026-12-22"
+    "price": 9315.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Paris-value": {
-    "price": 8955.0,
-    "observed_at": "2026-12-22"
+    "price": 9315.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Lisboa-cheapest": {
     "price": 8269.0,
-    "observed_at": "2026-12-22"
+    "observed_at": "2026-12-23"
   },
   "_current-Lisboa-value": {
-    "price": 8427.0,
-    "observed_at": "2026-12-22"
+    "price": 8269.0,
+    "observed_at": "2026-12-23"
   },
   "_current-Porto-cheapest": {
     "price": 7241.0,
@@ -2463,14 +2463,14 @@
     "arrival": "NCE",
     "outbound": "2027-01-06",
     "inbound": "2027-01-17",
-    "price": 9741.0,
-    "stops": 2,
-    "duration_minutes": 1020,
-    "airline": "ITA, Lufthansa",
+    "price": 8134.0,
+    "stops": 1,
+    "duration_minutes": 1070,
+    "airline": "ITA",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+NCE+on+2027-01-06",
-    "last_notified_signature": "GRU|NCE|2027-01-06|2027-01-17|ITA, Lufthansa|9741.0|2|1020"
+    "last_notified_signature": "GRU|NCE|2027-01-06|2027-01-17|ITA|8134.0|1|1070"
   },
   "GRU-MRS-2027-01-07-2027-01-19": {
     "origin": "GRU",
@@ -3947,14 +3947,14 @@
     "arrival": "CDG",
     "outbound": "2027-01-02",
     "inbound": "2027-01-17",
-    "price": 10460.0,
-    "stops": 1,
-    "duration_minutes": 1011,
-    "airline": "KLM",
+    "price": 9315.0,
+    "stops": 0,
+    "duration_minutes": 685,
+    "airline": "Air France",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+CDG+on+2027-01-02",
-    "last_notified_signature": "GRU|CDG|2027-01-02|2027-01-17|KLM|10460.0|1|1011"
+    "last_notified_signature": "GRU|CDG|2027-01-02|2027-01-17|Air France|9315.0|0|685"
   },
   "GRU-CDG-2027-01-03-2027-01-17": {
     "origin": "GRU",
