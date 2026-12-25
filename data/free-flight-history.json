@@ -2091,12 +2091,12 @@
     "observed_at": "2026-12-23"
   },
   "_current-Lisboa-cheapest": {
-    "price": 8679.0,
-    "observed_at": "2026-12-23"
+    "price": 11897.0,
+    "observed_at": "2026-12-25"
   },
   "_current-Lisboa-value": {
-    "price": 8679.0,
-    "observed_at": "2026-12-23"
+    "price": 11897.0,
+    "observed_at": "2026-12-25"
   },
   "_current-Porto-cheapest": {
     "price": 7554.0,
@@ -4543,5 +4543,19 @@
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+CDG+on+2027-01-04",
     "last_notified_signature": "VCP|CDG|2027-01-04|2027-01-19|Gol, Air France|10045.0|1|1020"
+  },
+  "VCP-LIS-2027-01-06-2027-01-19": {
+    "origin": "VCP",
+    "arrival": "LIS",
+    "outbound": "2027-01-06",
+    "inbound": "2027-01-19",
+    "price": 11897.0,
+    "stops": 1,
+    "duration_minutes": 815,
+    "airline": "Azul, Tap Air Portugal",
+    "departure": "",
+    "arrival_time": "",
+    "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+LIS+on+2027-01-06",
+    "last_notified_signature": "VCP|LIS|2027-01-06|2027-01-19|Azul, Tap Air Portugal|11897.0|1|815"
   }
 }
