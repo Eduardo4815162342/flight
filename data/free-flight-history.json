@@ -2083,11 +2083,11 @@
     "observed_at": "2026-12-25"
   },
   "_current-Paris-cheapest": {
-    "price": 9033.0,
+    "price": 10010.0,
     "observed_at": "2026-12-26"
   },
   "_current-Paris-value": {
-    "price": 9033.0,
+    "price": 10010.0,
     "observed_at": "2026-12-26"
   },
   "_current-Lisboa-cheapest": {
@@ -2107,11 +2107,11 @@
     "observed_at": "2026-12-25"
   },
   "_current-Lyon-cheapest": {
-    "price": 14442.0,
+    "price": 10105.0,
     "observed_at": "2026-12-26"
   },
   "_current-Lyon-value": {
-    "price": 14442.0,
+    "price": 10105.0,
     "observed_at": "2026-12-26"
   },
   "_current-Marselha-cheapest": {
@@ -2127,14 +2127,14 @@
     "arrival": "ORY",
     "outbound": "2027-01-06",
     "inbound": "2027-01-18",
-    "price": 9612.0,
+    "price": 10010.0,
     "stops": 2,
-    "duration_minutes": 1085,
-    "airline": "ITA",
+    "duration_minutes": 1025,
+    "airline": "LATAM, Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+ORY+on+2027-01-06",
-    "last_notified_signature": "GRU|ORY|2027-01-06|2027-01-18|ITA|9612.0|2|1085"
+    "last_notified_signature": "GRU|ORY|2027-01-06|2027-01-18|LATAM, Tap Air Portugal|10010.0|2|1025"
   },
   "GRU-CDG-2027-01-05-2027-01-17": {
     "origin": "GRU",
@@ -3849,14 +3849,14 @@
     "arrival": "LYS",
     "outbound": "2027-01-02",
     "inbound": "2027-01-17",
-    "price": 10219.0,
+    "price": 10105.0,
     "stops": 1,
-    "duration_minutes": 1320,
-    "airline": "Air France",
+    "duration_minutes": 1276,
+    "airline": "KLM",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+LYS+on+2027-01-02",
-    "last_notified_signature": "GRU|LYS|2027-01-02|2027-01-17|Air France|10219.0|1|1320"
+    "last_notified_signature": "GRU|LYS|2027-01-02|2027-01-17|KLM|10105.0|1|1276"
   },
   "VCP-LYS-2027-01-03-2027-01-19": {
     "origin": "VCP",
