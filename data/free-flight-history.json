@@ -1237,14 +1237,14 @@
     "arrival": "MRS",
     "outbound": "2027-01-03",
     "inbound": "2027-01-16",
-    "price": 8981.0,
-    "stops": 2,
-    "duration_minutes": 1030,
-    "airline": "ITA, Lufthansa",
+    "price": 10769.0,
+    "stops": 1,
+    "duration_minutes": 1015,
+    "airline": "Iberia",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+MRS+on+2027-01-03",
-    "last_notified_signature": "GRU|MRS|2027-01-03|2027-01-16|ITA, Lufthansa|8981.0|2|1030"
+    "last_notified_signature": "GRU|MRS|2027-01-03|2027-01-16|Iberia|10769.0|1|1015"
   },
   "VCP-MRS-2027-01-03-2027-01-19": {
     "origin": "VCP",
@@ -2115,12 +2115,12 @@
     "observed_at": "2026-12-26"
   },
   "_current-Marselha-cheapest": {
-    "price": 9593.0,
-    "observed_at": "2026-12-25"
+    "price": 10720.0,
+    "observed_at": "2026-12-26"
   },
   "_current-Marselha-value": {
-    "price": 9593.0,
-    "observed_at": "2026-12-25"
+    "price": 10769.0,
+    "observed_at": "2026-12-26"
   },
   "GRU-ORY-2027-01-06-2027-01-18": {
     "origin": "GRU",
@@ -2477,14 +2477,14 @@
     "arrival": "MRS",
     "outbound": "2027-01-07",
     "inbound": "2027-01-19",
-    "price": 9436.0,
-    "stops": 1,
-    "duration_minutes": 1316,
-    "airline": "KLM",
+    "price": 10720.0,
+    "stops": 2,
+    "duration_minutes": 1030,
+    "airline": "ITA, Lufthansa",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+MRS+on+2027-01-07",
-    "last_notified_signature": "GRU|MRS|2027-01-07|2027-01-19|KLM|9436.0|1|1316"
+    "last_notified_signature": "GRU|MRS|2027-01-07|2027-01-19|ITA, Lufthansa|10720.0|2|1030"
   },
   "GRU-OPO-2027-01-03-2027-01-16": {
     "origin": "GRU",
