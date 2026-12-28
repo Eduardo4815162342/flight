@@ -1797,14 +1797,14 @@
     "arrival": "MAD",
     "outbound": "2027-01-06",
     "inbound": "2027-01-17",
-    "price": 9039.0,
+    "price": 9342.0,
     "stops": 1,
-    "duration_minutes": 905,
-    "airline": "ITA",
+    "duration_minutes": 1020,
+    "airline": "Avianca",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+MAD+on+2027-01-06",
-    "last_notified_signature": "GRU|MAD|2027-01-06|2027-01-17|ITA|9039.0|1|905"
+    "last_notified_signature": "GRU|MAD|2027-01-06|2027-01-17|Avianca|9342.0|1|1020"
   },
   "GRU-BCN-2027-01-05-2027-01-17": {
     "origin": "GRU",
@@ -1909,14 +1909,14 @@
     "arrival": "ORY",
     "outbound": "2027-01-06",
     "inbound": "2027-01-16",
-    "price": 9030.0,
+    "price": 8930.0,
     "stops": 2,
-    "duration_minutes": 1265,
+    "duration_minutes": 1085,
     "airline": "ITA",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+ORY+on+2027-01-06",
-    "last_notified_signature": "GRU|ORY|2027-01-06|2027-01-16|ITA|9030.0|2|1265"
+    "last_notified_signature": "GRU|ORY|2027-01-06|2027-01-16|ITA|8930.0|2|1085"
   },
   "GRU-OPO-2027-01-03-2027-01-19": {
     "origin": "GRU",
@@ -2059,12 +2059,12 @@
     "last_notified_signature": "VCP|MRS|2027-01-04|2027-01-19|Azul, Tap Air Portugal|11216.0|1|955"
   },
   "_current-Madrid-cheapest": {
-    "price": 7832.0,
-    "observed_at": "2026-12-27"
+    "price": 9342.0,
+    "observed_at": "2026-12-28"
   },
   "_current-Madrid-value": {
-    "price": 7832.0,
-    "observed_at": "2026-12-27"
+    "price": 9342.0,
+    "observed_at": "2026-12-28"
   },
   "_current-Barcelona-cheapest": {
     "price": 6689.0,
@@ -2083,12 +2083,12 @@
     "observed_at": "2026-12-27"
   },
   "_current-Paris-cheapest": {
-    "price": 10010.0,
-    "observed_at": "2026-12-26"
+    "price": 8930.0,
+    "observed_at": "2026-12-28"
   },
   "_current-Paris-value": {
-    "price": 10010.0,
-    "observed_at": "2026-12-26"
+    "price": 8930.0,
+    "observed_at": "2026-12-28"
   },
   "_current-Lisboa-cheapest": {
     "price": 7563.0,
