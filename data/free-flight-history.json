@@ -1825,14 +1825,14 @@
     "arrival": "ORY",
     "outbound": "2027-01-04",
     "inbound": "2027-01-16",
-    "price": 8201.0,
-    "stops": 1,
-    "duration_minutes": 1175,
-    "airline": "Iberia",
+    "price": 9497.0,
+    "stops": 2,
+    "duration_minutes": 1085,
+    "airline": "ITA",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+ORY+on+2027-01-04",
-    "last_notified_signature": "GRU|ORY|2027-01-04|2027-01-16|Iberia|8201.0|1|1175"
+    "last_notified_signature": "GRU|ORY|2027-01-04|2027-01-16|ITA|9497.0|2|1085"
   },
   "VCP-OPO-2027-01-07-2027-01-17": {
     "origin": "VCP",
@@ -2059,11 +2059,11 @@
     "last_notified_signature": "VCP|MRS|2027-01-04|2027-01-19|Azul, Tap Air Portugal|11216.0|1|955"
   },
   "_current-Madrid-cheapest": {
-    "price": 7430.0,
+    "price": 11098.0,
     "observed_at": "2026-12-30"
   },
   "_current-Madrid-value": {
-    "price": 7430.0,
+    "price": 11098.0,
     "observed_at": "2026-12-30"
   },
   "_current-Barcelona-cheapest": {
@@ -2083,11 +2083,11 @@
     "observed_at": "2026-12-30"
   },
   "_current-Paris-cheapest": {
-    "price": 9212.0,
+    "price": 9497.0,
     "observed_at": "2026-12-30"
   },
   "_current-Paris-value": {
-    "price": 9212.0,
+    "price": 9497.0,
     "observed_at": "2026-12-30"
   },
   "_current-Lisboa-cheapest": {
@@ -3555,14 +3555,14 @@
     "arrival": "MAD",
     "outbound": "2027-01-07",
     "inbound": "2027-01-18",
-    "price": 9729.0,
+    "price": 11098.0,
     "stops": 2,
     "duration_minutes": 1230,
     "airline": "Azul, Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+MAD+on+2027-01-07",
-    "last_notified_signature": "VCP|MAD|2027-01-07|2027-01-18|Azul, Tap Air Portugal|9729.0|2|1230"
+    "last_notified_signature": "VCP|MAD|2027-01-07|2027-01-18|Azul, Tap Air Portugal|11098.0|2|1230"
   },
   "VCP-MAD-2027-01-05-2027-01-16": {
     "origin": "VCP",
