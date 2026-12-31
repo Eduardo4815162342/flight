@@ -257,14 +257,14 @@
     "arrival": "LIS",
     "outbound": "2027-01-05",
     "inbound": "2027-01-18",
-    "price": 7563.0,
+    "price": 7471.0,
     "stops": 1,
-    "duration_minutes": 995,
-    "airline": "Iberia",
+    "duration_minutes": 1000,
+    "airline": "LATAM, Air Europa",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+LIS+on+2027-01-05",
-    "last_notified_signature": "GRU|LIS|2027-01-05|2027-01-18|Iberia|7563.0|1|995"
+    "last_notified_signature": "GRU|LIS|2027-01-05|2027-01-18|LATAM, Air Europa|7471.0|1|1000"
   },
   "GRU-ORY-2027-01-02-2027-01-18": {
     "origin": "GRU",
@@ -439,14 +439,14 @@
     "arrival": "BCN",
     "outbound": "2027-01-06",
     "inbound": "2027-01-16",
-    "price": 8936.0,
+    "price": 8366.0,
     "stops": 1,
-    "duration_minutes": 915,
-    "airline": "ITA",
+    "duration_minutes": 1060,
+    "airline": "Iberia",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+BCN+on+2027-01-06",
-    "last_notified_signature": "GRU|BCN|2027-01-06|2027-01-16|ITA|8936.0|1|915"
+    "last_notified_signature": "GRU|BCN|2027-01-06|2027-01-16|Iberia|8366.0|1|1060"
   },
   "GRU-MAD-2027-01-06-2027-01-18": {
     "origin": "GRU",
@@ -1727,14 +1727,14 @@
     "arrival": "LYS",
     "outbound": "2027-01-05",
     "inbound": "2027-01-19",
-    "price": 9678.0,
+    "price": 9795.0,
     "stops": 1,
     "duration_minutes": 1210,
     "airline": "LATAM, Iberia",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+GRU+to+LYS+on+2027-01-05",
-    "last_notified_signature": "GRU|LYS|2027-01-05|2027-01-19|LATAM, Iberia|9678.0|1|1210"
+    "last_notified_signature": "GRU|LYS|2027-01-05|2027-01-19|LATAM, Iberia|9795.0|1|1210"
   },
   "VCP-MRS-2027-01-07-2027-01-17": {
     "origin": "VCP",
@@ -2067,12 +2067,12 @@
     "observed_at": "2026-12-30"
   },
   "_current-Barcelona-cheapest": {
-    "price": 14183.0,
-    "observed_at": "2026-12-30"
+    "price": 8366.0,
+    "observed_at": "2026-12-31"
   },
   "_current-Barcelona-value": {
-    "price": 14183.0,
-    "observed_at": "2026-12-30"
+    "price": 8366.0,
+    "observed_at": "2026-12-31"
   },
   "_current-Nice-cheapest": {
     "price": 8138.0,
@@ -2083,20 +2083,20 @@
     "observed_at": "2026-12-30"
   },
   "_current-Paris-cheapest": {
-    "price": 9497.0,
-    "observed_at": "2026-12-30"
+    "price": 20923.0,
+    "observed_at": "2026-12-31"
   },
   "_current-Paris-value": {
-    "price": 9497.0,
-    "observed_at": "2026-12-30"
+    "price": 20923.0,
+    "observed_at": "2026-12-31"
   },
   "_current-Lisboa-cheapest": {
-    "price": 8388.0,
-    "observed_at": "2026-12-30"
+    "price": 7471.0,
+    "observed_at": "2026-12-31"
   },
   "_current-Lisboa-value": {
-    "price": 12353.0,
-    "observed_at": "2026-12-30"
+    "price": 7471.0,
+    "observed_at": "2026-12-31"
   },
   "_current-Porto-cheapest": {
     "price": 9343.0,
@@ -2107,12 +2107,12 @@
     "observed_at": "2026-12-30"
   },
   "_current-Lyon-cheapest": {
-    "price": 9678.0,
-    "observed_at": "2026-12-30"
+    "price": 9795.0,
+    "observed_at": "2026-12-31"
   },
   "_current-Lyon-value": {
-    "price": 15131.0,
-    "observed_at": "2026-12-30"
+    "price": 9795.0,
+    "observed_at": "2026-12-31"
   },
   "_current-Marselha-cheapest": {
     "price": 10770.0,
@@ -4605,13 +4605,13 @@
     "arrival": "ORY",
     "outbound": "2027-01-02",
     "inbound": "2027-01-18",
-    "price": 18167.0,
+    "price": 20923.0,
     "stops": 2,
-    "duration_minutes": 1270,
-    "airline": "Azul, Air Europa",
+    "duration_minutes": 1145,
+    "airline": "Azul, Tap Air Portugal",
     "departure": "",
     "arrival_time": "",
     "link": "https://www.google.com/travel/flights?q=flights+from+VCP+to+ORY+on+2027-01-02",
-    "last_notified_signature": "VCP|ORY|2027-01-02|2027-01-18|Azul, Air Europa|18167.0|2|1270"
+    "last_notified_signature": "VCP|ORY|2027-01-02|2027-01-18|Azul, Tap Air Portugal|20923.0|2|1145"
   }
 }
